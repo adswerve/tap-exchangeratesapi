@@ -1,5 +1,5 @@
 {
     "base": "AUD",
-    "start_date": "2017-02-02",
-    "apikey": "YOUR_APILAYER_API_KEY"
+    "start_date": "2023-04-18",
+    "api_key": "YOUR_APILAYER_API_KEY"
 }

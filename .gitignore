@@ -89,7 +89,7 @@ ENV/
 .ropeproject
 
 #pycharm project settings
-.idea/codestream.xml
+.idea/
 
 # Custom stuff
 env.sh
